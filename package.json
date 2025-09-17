@@ -1,0 +1,30 @@
+{
+  "name": "electron-key-chain",
+  "version": "1.0.0",
+  "description": "Test to store auth keys in OS keychain using electron",
+  "main": "src/main.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "ELECTRON_ENABLE_LOGGING=true electron .",
+    "start": "electron ."
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Sarabostani/electron-key-chain.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Sarabostani/electron-key-chain/issues"
+  },
+  "homepage": "https://github.com/Sarabostani/electron-key-chain#readme",
+  "dependencies": {
+    "electron": "^38.1.2",
+    "electron-squirrel-startup": "^1.0.1",
+    "electron-store": "^10.1.0",
+    "google-auth-library": "^10.3.0",
+    "keytar": "^7.9.0"
+  }
+}
